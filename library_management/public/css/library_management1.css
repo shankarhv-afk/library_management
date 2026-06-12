@@ -1,0 +1,67 @@
+/* Library Website */
+
+.library-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+}
+
+.article-row-container {
+    margin-bottom: 20px;
+}
+
+.article-row {
+    display: flex;
+    gap: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 15px;
+    background: #fff;
+}
+
+.article-row-image img {
+    width: 150px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.article-row-content {
+    flex: 1;
+}
+
+.article-row-title {
+    margin-bottom: 10px;
+}
+
+.article-row-title a {
+    text-decoration: none;
+    color: #2c3e50;
+}
+
+.article-row-title a:hover {
+    color: #0d6efd;
+}
+
+.article-description {
+    color: #555;
+    line-height: 1.6;
+}
+
+.library-status {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.available {
+    background: #d1fae5;
+    color: #065f46;
+}
+
+.issued {
+    background: #fee2e2;
+    color: #991b1b;
+}

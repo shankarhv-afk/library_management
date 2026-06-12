@@ -1,0 +1,53 @@
+<div class="article-row-container">
+	
+	<div class="article-row">
+		{% if doc.attach_image %}
+		<div class="article-row-image">
+			<img src="{{ doc.attach_image }}" alt="{{ doc.article_name }}" />
+		</div>
+		{% endif %}
+
+		<div class="article-row-content">
+			<div class="article-row-header">
+				<div>
+					<h3 class="article-row-title">
+						<a href="{{ doc.route }}">{{ doc.article_name }}</a>
+					</h3>
+					{% if doc.author %}
+					<p class="article-row-author">By {{ doc.author }}</p>
+					{% endif %}
+				</div>
+
+				{% if doc.status %}
+				<span class="badge badge-{{ doc.status | lower }}">{{ doc.status }}</span>
+				{% endif %}
+			</div>
+
+			<div class="article-row-meta">
+				{% if doc.publisher %}
+				<span class="meta-item">
+					<strong>Publisher:</strong> {{ doc.publisher }}
+				</span>
+				{% endif %}
+
+				{% if doc.isbn %}
+				<span class="meta-item">
+					<strong>ISBN:</strong> {{ doc.isbn }}
+				</span>
+				{% endif %}
+			</div>
+
+			{% if doc.description %}
+			<div class="article-row-description">
+				{{ doc.description | truncate(300) }}
+			</div>
+			{% endif %}
+
+			<div class="article-row-footer">
+				<small class="text-muted">
+					Modified: {{ frappe.utils.format_date(doc.modified) }}
+				</small>
+			</div>
+		</div>
+	</div>
+</div>

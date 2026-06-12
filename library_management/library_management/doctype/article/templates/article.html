@@ -1,0 +1,58 @@
+{% extends "templates/web.html" %}
+
+
+{% block page_content %}
+<div class="article-container">
+	<div class="article-main">
+		{% if doc.attach_image %}
+		<div class="article-image-section">
+			<img src="{{ doc.attach_image }}" alt="{{ doc.article_name }}" class="article-cover-image" />
+		</div>
+		{% endif %}
+
+		<div class="article-info-section">
+			<h1 class="article-title">{{ doc.article_name }}</h1>
+			
+			{% if doc.author %}
+			<p class="article-author">By {{ doc.author }}</p>
+			{% endif %}
+
+			{% if doc.status %}
+			<div class="article-status-badge">
+				<span class="badge badge-{{ doc.status | lower }}">{{ doc.status }}</span>
+			</div>
+			{% endif %}
+
+			<div class="article-metadata-block">
+				{% if doc.publisher %}
+				<p class="metadata-row">
+					<strong>Publisher:</strong> {{ doc.publisher }}
+				</p>
+				{% endif %}
+
+				{% if doc.isbn %}
+				<p class="metadata-row">
+					<strong>ISBN:</strong> {{ doc.isbn }}
+				</p>
+				{% endif %}
+			</div>
+
+			{% if doc.description %}
+			<div class="article-description">
+				{{ doc.description }}
+			</div>
+			{% endif %}
+		</div>
+	</div>
+
+	<div class="article-footer">
+		<hr />
+		<p class="text-muted">
+			<small>
+				Created: {{ frappe.utils.format_date(doc.creation) }} | Last Modified: {{ frappe.utils.format_date(doc.modified) }}
+			</small>
+		</p>
+	</div>
+</div>
+
+{% endblock %}

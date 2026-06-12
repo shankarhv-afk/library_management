@@ -1,0 +1,23 @@
+/* Library Management Desk Styling */
+
+[data-doctype="Article"] .form-section,
+[data-doctype="Member"] .form-section,
+[data-doctype="Book Issue"] .form-section {
+    border-radius: 8px;
+}
+
+.indicator-pill.green {
+    font-weight: 600;
+}
+
+.indicator-pill.orange {
+    font-weight: 600;
+}
+
+.page-title .title-text {
+    font-weight: 600;
+}
+
+.widget-head {
+    border-bottom: 1px solid #e5e7eb;
+}

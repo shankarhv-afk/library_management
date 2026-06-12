@@ -1,0 +1,124 @@
+// Library Management Website Theme Customizations
+// ================================================
+
+// Define custom colors and variables
+$primary-color: #2c3e50;
+$secondary-color: #3498db;
+$accent-color: #e74c3c;
+$light-gray: #ecf0f1;
+$dark-gray: #34495e;
+
+// Header styling
+header {
+	background-color: $primary-color;
+	color: white;
+	
+	nav {
+		background-color: darken($primary-color, 5%);
+		
+		a {
+			color: white;
+			
+			&:hover {
+				color: $secondary-color;
+				transition: color 0.3s ease;
+			}
+		}
+	}
+}
+
+// Body styling
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	line-height: 1.6;
+	color: $dark-gray;
+}
+
+// Links styling
+a {
+	color: $secondary-color;
+	text-decoration: none;
+	transition: color 0.3s ease;
+	
+	&:hover {
+		color: $accent-color;
+	}
+}
+
+// Button styling
+button,
+.btn {
+	background-color: $secondary-color;
+	color: white;
+	border: none;
+	padding: 10px 20px;
+	border-radius: 4px;
+	cursor: pointer;
+	transition: background-color 0.3s ease;
+	
+	&:hover {
+		background-color: darken($secondary-color, 10%);
+	}
+	
+	&.btn-primary {
+		background-color: $primary-color;
+		
+		&:hover {
+			background-color: darken($primary-color, 10%);
+		}
+	}
+	
+	&.btn-danger {
+		background-color: $accent-color;
+		
+		&:hover {
+			background-color: darken($accent-color, 10%);
+		}
+	}
+}
+
+// Container styling
+.container {
+	max-width: 1200px;
+	margin: 0 auto;
+	padding: 0 20px;
+}
+
+// Content styling
+main,
+.content {
+	background-color: white;
+	padding: 20px;
+	margin: 20px 0;
+	border-radius: 4px;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+// Footer styling
+footer {
+	background-color: $dark-gray;
+	color: white;
+	padding: 20px;
+	text-align: center;
+	margin-top: 40px;
+	
+	a {
+		color: $secondary-color;
+		
+		&:hover {
+			color: white;
+		}
+	}
+}
+
+// Responsive design
+@media (max-width: 768px) {
+	.container {
+		padding: 0 15px;
+	}
+	
+	main,
+	.content {
+		padding: 15px;
+	}
+}
